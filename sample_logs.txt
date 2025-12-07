@@ -1,0 +1,2 @@
+[2025-12-08 10:00:00] 192.0.2.1 → 198.51.100.2 | SRC: United States - Ashburn | DST: Unknown
+[2025-12-08 10:00:01] 198.51.100.2 → 192.0.2.1 | SRC: Unknown | DST: United States - Ashburn
